@@ -2,7 +2,7 @@
 
 本目录存放博客文章 **《【我来帮你问 AI】万字统计学》** 中所有的统计学验证与回测脚本。
 
-👉 **阅读完整文章**：[【我来帮你问 AI】万字统计学（待发布后补上具体链接）](https://seahwm.github.io/my-hexo-blog/categories/%E6%88%91%E6%9D%A5%E5%B8%AE%E4%BD%A0%E9%97%AEAI/)  
+👉 **阅读完整文章**：[【我来帮你问 AI】万字统计学 | xxxz的博客](https://seahwm.github.io/my-hexo-blog/2026/12/05/%E3%80%90%E6%88%91%E6%9D%A5%E5%B8%AE%E4%BD%A0%E9%97%AEAI%E3%80%91%E4%B8%87%E5%AD%97%E7%BB%9F%E8%AE%A1%E5%AD%A6/)  
 👉 **所属博客专栏**：[xxxz的博客 — 我来帮你问 AI](https://seahwm.github.io/my-hexo-blog/categories/%E6%88%91%E6%9D%A5%E5%B8%AE%E4%BD%A0%E9%97%AEAI/)
 
 ---
